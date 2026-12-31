@@ -1,0 +1,265 @@
+{
+  "title": "Vendor Management Policy",
+  "content": [],
+  "sections": [
+    {
+      "order": 1,
+      "header": "1. Introduction",
+      "level": 2,
+      "line": 19,
+      "content": [
+        {
+          "order": 1,
+          "type": "paragraph",
+          "content": "This policy explains how vendors are selected and\nmanaged. It applies to every department that\nbuys goods or services.",
+          "lines": [
+            21,
+            28
+          ]
+        },
+        {
+          "order": 2,
+          "type": "paragraph",
+          "content": "Second paragraph with **bold** text.",
+          "lines": [
+            33,
+            33
+          ]
+        }
+      ],
+      "sub_headers": []
+    },
+    {
+      "order": 2,
+      "header": "2. Responsibilities",
+      "level": 2,
+      "line": 35,
+      "content": [
+        {
+          "order": 1,
+          "type": "paragraph",
+          "content": "The owners must:",
+          "lines": [
+            37,
+            37
+          ]
+        },
+        {
+          "order": 2,
+          "type": "list_item",
+          "content": "1. Review contracts\na. Check the liability clause\nb. Check the renewal date\n   - at least 90 days ahead",
+          "lines": [
+            39,
+            42
+          ]
+        },
+        {
+          "order": 3,
+          "type": "list_item",
+          "content": "2. Approve spend",
+          "lines": [
+            43,
+            43
+          ]
+        },
+        {
+          "order": 4,
+          "type": "list_item",
+          "content": "• Track performance\no Monthly scorecard\no Quarterly review",
+          "lines": [
+            45,
+            47
+          ]
+        },
+        {
+          "order": 5,
+          "type": "list_item",
+          "content": "• Escalate issues",
+          "lines": [
+            48,
+            48
+          ]
+        }
+      ],
+      "sub_headers": [
+        {
+          "order": 1,
+          "header": "2.1 Procurement",
+          "level": 3,
+          "line": 50,
+          "content": [
+            {
+              "order": 1,
+              "type": "paragraph",
+              "content": "Procurement signs last.",
+              "lines": [
+                52,
+                52
+              ]
+            }
+          ],
+          "sub_headers": []
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "header": "3. Rate Card",
+      "level": 2,
+      "line": 54,
+      "content": [
+        {
+          "order": 1,
+          "type": "table",
+          "content": "| Role | Region | Rate |\n|------|--------|------|\n| Engineer | EU | 100 |\n| Analyst | EU | 80 |\n| Manager | US | 150 |\n| Director | US | 220 |\n| Partner | US | 300 |",
+          "lines": [
+            56,
+            75
+          ]
+        },
+        {
+          "order": 2,
+          "type": "paragraph",
+          "content": "Rates exclude tax.",
+          "lines": [
+            77,
+            77
+          ]
+        }
+      ],
+      "sub_headers": []
+    }
+  ],
+  "removed": [
+    {
+      "line": 1,
+      "reason": "front_matter",
+      "text": "---"
+    },
+    {
+      "line": 2,
+      "reason": "front_matter",
+      "text": "author: ops"
+    },
+    {
+      "line": 3,
+      "reason": "front_matter",
+      "text": "---"
+    },
+    {
+      "line": 4,
+      "reason": "header_footer",
+      "text": "Acme Corp | Internal Policy"
+    },
+    {
+      "line": 8,
+      "reason": "toc",
+      "text": "## Table of Contents"
+    },
+    {
+      "line": 10,
+      "reason": "toc",
+      "text": "1. Introduction ........ 1"
+    },
+    {
+      "line": 11,
+      "reason": "toc",
+      "text": "2. Responsibilities ........ 2"
+    },
+    {
+      "line": 12,
+      "reason": "toc",
+      "text": "   2.1 Procurement ........ 2"
+    },
+    {
+      "line": 13,
+      "reason": "toc",
+      "text": "3. Rate Card ........ 3"
+    },
+    {
+      "line": 15,
+      "reason": "page_number",
+      "text": "Page 1 of 4"
+    },
+    {
+      "line": 16,
+      "reason": "page_marker",
+      "text": "<!-- PageBreak -->"
+    },
+    {
+      "line": 17,
+      "reason": "header_footer",
+      "text": "Acme Corp | Internal Policy"
+    },
+    {
+      "line": 24,
+      "reason": "page_number",
+      "text": "Page 2 of 4"
+    },
+    {
+      "line": 25,
+      "reason": "page_marker",
+      "text": "<!-- PageBreak -->"
+    },
+    {
+      "line": 26,
+      "reason": "header_footer",
+      "text": "Acme Corp | Internal Policy"
+    },
+    {
+      "line": 30,
+      "reason": "unclosed_fence",
+      "text": "~~~~~~~~"
+    },
+    {
+      "line": 31,
+      "reason": "junk",
+      "text": " □□□"
+    },
+    {
+      "line": 61,
+      "reason": "page_number",
+      "text": "Page 3 of 4"
+    },
+    {
+      "line": 62,
+      "reason": "page_marker",
+      "text": "<!-- PageBreak -->"
+    },
+    {
+      "line": 63,
+      "reason": "header_footer",
+      "text": "Acme Corp | Internal Policy"
+    },
+    {
+      "line": 65,
+      "reason": "repeated_table_header",
+      "text": "| Role | Region | Rate |"
+    },
+    {
+      "line": 66,
+      "reason": "repeated_table_header",
+      "text": "|------|--------|------|"
+    },
+    {
+      "line": 69,
+      "reason": "page_number",
+      "text": "Page 4 of 4"
+    },
+    {
+      "line": 70,
+      "reason": "page_marker",
+      "text": "<!-- PageBreak -->"
+    },
+    {
+      "line": 71,
+      "reason": "header_footer",
+      "text": "Acme Corp | Internal Policy"
+    },
+    {
+      "line": 74,
+      "reason": "repeated_table_header",
+      "text": "|----------|----|-----|"
+    }
+  ]
+}
