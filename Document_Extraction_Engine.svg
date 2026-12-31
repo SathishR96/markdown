@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2450" height="1060" viewBox="0 0 2450 1060" xmlns:c2pa="http://c2pa.org/manifest"><defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#0F172A" flood-opacity="0.10"/></filter><marker id="m475569" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m94A3B8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94A3B8"/></marker><marker id="m0E7490" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E7490"/></marker><marker id="mC0392B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker><marker id="mB45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="m2E7D32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="m7E3FA8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7E3FA8"/></marker></defs><rect width="2450" height="1060" fill="#FFFFFF"/>
+<text x="40" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">Document Extraction Engine</text>
+<text x="40" y="82" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#64748B">PDF · DOCX · DOC · PPTX → LibreOffice (headless) → canonical PDF  ·  Nemotron Parse layout  ·  Gemma 4 vision for images &amp; tables  ·  Gemma 4 judge with bounded repair loop  ·  Markdown + structured JSON</text>
+<rect x="150" y="120" width="270" height="620" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M150,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#2563EB"/>
+<text x="166" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">01</text>
+<text x="190" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">INGESTION</text>
+<rect x="480" y="120" width="270" height="620" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M480,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#0D9488"/>
+<text x="496" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">02</text>
+<text x="520" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">NORMALIZE &amp; RENDER</text>
+<rect x="810" y="120" width="270" height="620" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M810,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#7C3AED"/>
+<text x="826" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">03</text>
+<text x="850" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">LAYOUT &amp; EXTRACTION</text>
+<rect x="1140" y="120" width="270" height="620" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M1140,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#0284C7"/>
+<text x="1156" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">04</text>
+<text x="1180" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">SPATIAL MODEL &amp; VISION</text>
+<rect x="1470" y="120" width="270" height="620" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M1470,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#D97706"/>
+<text x="1486" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">05</text>
+<text x="1510" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">RECONSTRUCTION</text>
+<rect x="1800" y="120" width="270" height="620" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M1800,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#DC2626"/>
+<text x="1816" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">06</text>
+<text x="1840" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">VALIDATION &amp; REPAIR</text>
+<rect x="2130" y="120" width="270" height="620" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M2130,132 a12,12 0 0 1 12,-12 h246 a12,12 0 0 1 12,12 v32 h-270 z" fill="#16A34A"/>
+<text x="2146" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" fill-opacity="0.75">07</text>
+<text x="2170" y="148" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">OUTPUT LAYER</text>
+<rect x="150" y="826" width="2250" height="150" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="1760" y="850" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="1">PERSISTENT STORAGE</text>
+<path d="M112,218.0 L175,218.0" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112,218.0 L175,218.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M175,234 L162,234 L162,845 L285.0,845 L285.0,868" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175,234 L162,234 L162,845 L285.0,845 L285.0,868" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#m94A3B8)"/>
+<path d="M285.0,246 L285.0,290" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285.0,246 L285.0,290" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M285.0,346 L285.0,380" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285.0,346 L285.0,380" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M360.0,420 L450.0,420 L450.0,218.0 L505,218.0" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360.0,420 L450.0,420 L450.0,218.0 L505,218.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g><rect x="380.9" y="411.25" width="48.199999999999996" height="17.5" rx="8.75" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="405.0" y="423.42" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">Office</text></g>
+<path d="M285.0,460 L285.0,484 L462.0,484 L462.0,306 L505,306" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285.0,460 L285.0,484 L462.0,484 L462.0,306 L505,306" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g><rect x="339.45" y="475.25" width="31.099999999999998" height="17.5" rx="8.75" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="355.0" y="487.42" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">PDF</text></g>
+<path d="M615.0,246 L615.0,280" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0,246 L615.0,280" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M505,322 L492,322 L492,845 L285.0,845" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M505,322 L492,322 L492,845 L285.0,845" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<path d="M615.0,336 L615.0,362" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0,336 L615.0,362" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M615.0,414 L615.0,428 L557.5,428 L557.5,444" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0,414 L615.0,428 L557.5,428 L557.5,444" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M615.0,428 L672.5,428 L672.5,444" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0,428 L672.5,428 L672.5,444" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M557.5,496 L557.5,510 L615.0,510 L615.0,526" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M557.5,496 L557.5,510 L615.0,510 L615.0,526" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M672.5,496 L672.5,510 L615.0,510" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M672.5,496 L672.5,510 L615.0,510" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M615.0,574 L615.0,604" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0,574 L615.0,604" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M615.0,652 L615.0,868" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0,652 L615.0,868" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#m94A3B8)"/>
+<path d="M725,628 L780.0,628 L780.0,218.0 L835,218.0" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725,628 L780.0,628 L780.0,218.0 L835,218.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g transform="rotate(-90 780.0 430)"><rect x="740.0" y="421.0" width="80.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="780.0" y="433.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#475569">Page images</text></g>
+<path d="M945.0,251 L945.0,268 L835,268 L835,456" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M945.0,251 L945.0,268 L835,268 L835,456" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M835,316 L855,316" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1025,316 L1050,316" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M835,386 L855,386" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1025,386 L1050,386" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M835,456 L855,456" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1025,456 L1050,456" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M1050,316 L1050,505 L945.0,505 L945.0,520" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1050,316 L1050,505 L945.0,505 L945.0,520" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1055,548 L1110.0,548 L1110.0,218.0 L1165,218.0" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1055,548 L1110.0,548 L1110.0,218.0 L1165,218.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g transform="rotate(-90 1110.0 400)"><rect x="1058.0" y="391.0" width="104.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="1110.0" y="403.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#475569">Normalized meta</text></g>
+<path d="M1275.0,252 L1275.0,280" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1275.0,252 L1275.0,280" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1275.0,332 L1275.0,354" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1275.0,332 L1275.0,354" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1165,234 L1152,234 L1152,845 L1275.0,845 L1275.0,868" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1165,234 L1152,234 L1152,845 L1275.0,845 L1275.0,868" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#m94A3B8)"/>
+<path d="M1385,380 L1440.0,380 L1440.0,218.0 L1495,218.0" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1385,380 L1440.0,380 L1440.0,218.0 L1495,218.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g transform="rotate(-90 1440.0 300)"><rect x="1397.0" y="291.0" width="86.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="1440.0" y="303.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#475569">Spatial JSON</text></g>
+<path d="M1385,306 L1398,306 L1398,486 L1385,486" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1385,306 L1398,306 L1398,486 L1385,486" fill="none" stroke="#0E7490" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<g transform="rotate(-90 1398 410)"><rect x="1334.3" y="401.5" width="127.39999999999999" height="17" rx="8.5" fill="#FFFFFF" stroke="#0E7490" stroke-width="1"/><text x="1398" y="413.24" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="600" fill="#0E7490">Figure + table bboxes</text></g>
+<path d="M1275.0,510 L1275.0,534" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1275.0,510 L1275.0,534" fill="none" stroke="#0E7490" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<path d="M1275.0,600 L1275.0,612 L1217.5,612 L1217.5,624" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1275.0,600 L1275.0,612 L1217.5,612 L1217.5,624" fill="none" stroke="#0E7490" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<path d="M1275.0,612 L1332.5,612 L1332.5,624" fill="none" stroke="#0E7490" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<path d="M1332.5,682 L1332.5,700 L1432.0,700 L1432.0,480 L1495,480" fill="none" stroke="#FFFFFF" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1332.5,682 L1332.5,700 L1432.0,700 L1432.0,480 L1495,480" fill="none" stroke="#0E7490" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<path d="M1217.5,682 L1217.5,716 L1450.0,716 L1450.0,568 L1495,568" fill="none" stroke="#FFFFFF" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1217.5,682 L1217.5,716 L1450.0,716 L1450.0,568 L1495,568" fill="none" stroke="#0E7490" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<path d="M1605.0,242 L1605.0,278" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1605.0,242 L1605.0,278" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1605.0,330 L1605.0,366" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1605.0,330 L1605.0,366" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1605.0,418 L1605.0,454" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1605.0,418 L1605.0,454" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1605.0,506 L1605.0,542" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1605.0,506 L1605.0,542" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1605.0,594 L1605.0,630" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1605.0,594 L1605.0,630" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1715,656 L1770.0,656 L1770.0,218.0 L1825,218.0" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1715,656 L1770.0,656 L1770.0,218.0 L1825,218.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g transform="rotate(-90 1770.0 440)"><rect x="1715.0" y="431.0" width="110.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="1770.0" y="443.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#475569">Candidate layout</text></g>
+<path d="M1605.0,682 L1605.0,770 L2115.0,770 L2115.0,232 L2155,232" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1605.0,682 L1605.0,770 L2115.0,770 L2115.0,232 L2155,232" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 3" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<g><rect x="1816.0" y="761.0" width="128.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="1880" y="773.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#475569">Draft (direct path)</text></g>
+<path d="M1935.0,251 L1935.0,290" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1935.0,251 L1935.0,290" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1935.0,346 L1935.0,380" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1935.0,346 L1935.0,380" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M1875.0,434 L1875.0,560" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1875.0,434 L1875.0,560" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#mC0392B)"/>
+<path d="M1995.0,560 L1995.0,434" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1995.0,560 L1995.0,434" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#mC0392B)"/>
+<path d="M1925,588 L1945,588" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1925,588 L1945,588" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#mC0392B)"/>
+<g><rect x="1856.0" y="501.0" width="38.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#C0392B" stroke-width="1"/><text x="1875.0" y="513.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#C0392B">FAIL</text></g>
+<g><rect x="1958.3" y="501.5" width="73.4" height="17" rx="8.5" fill="#FFFFFF" stroke="#C0392B" stroke-width="1"/><text x="1995.0" y="513.24" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="600" fill="#C0392B">RE-EVALUATE</text></g>
+<path d="M2045,218.0 L2058,218.0 L2058,588 L2045,588" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2045,218.0 L2058,218.0 L2058,588 L2045,588" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="2 3" stroke-linejoin="round" marker-end="url(#mB45309)"/>
+<g transform="rotate(-90 2058 300)"><rect x="2027.0" y="291.0" width="62.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/><text x="2058" y="303.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#B45309">Critique</text></g>
+<path d="M2010.0,425 L2090.0,425 L2090.0,210 L2155,210" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2010.0,425 L2090.0,425 L2090.0,210 L2155,210" fill="none" stroke="#2E7D32" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#m2E7D32)"/>
+<g transform="rotate(-90 2090.0 320)"><rect x="2071.0" y="311.0" width="38.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1"/><text x="2090.0" y="323.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#2E7D32">PASS</text></g>
+<path d="M1860.0,425 L1812,425 L1812,795 L75,795 L75,300" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1860.0,425 L1812,425 L1812,795 L75,795 L75,300" fill="none" stroke="#7E3FA8" stroke-width="2" stroke-dasharray="1.5 4" stroke-linejoin="round" marker-end="url(#m7E3FA8)"/>
+<g><rect x="427.0" y="786.0" width="146.0" height="18" rx="9.0" fill="#FFFFFF" stroke="#7E3FA8" stroke-width="1"/><text x="500" y="798.6" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#7E3FA8">MAX RETRIES → Escalate</text></g>
+<path d="M2265.0,246 L2265.0,300" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2265.0,246 L2265.0,300" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M2265.0,356 L2265.0,388 L2207.5,388 L2207.5,420" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2265.0,356 L2265.0,388 L2207.5,388 L2207.5,420" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M2265.0,388 L2322.5,388 L2322.5,420" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2265.0,388 L2322.5,388 L2322.5,420" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<path d="M2207.5,478 L2207.5,520 L2265.0,520" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2207.5,478 L2207.5,520 L2265.0,520" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<path d="M2322.5,478 L2322.5,520 L2265.0,520 L2265.0,868" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2322.5,478 L2322.5,520 L2265.0,520 L2265.0,868" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#m94A3B8)"/>
+<circle cx="75" cy="196.0" r="11" fill="#E2E8F0" stroke="#334155" stroke-width="1.6"/>
+<path d="M52,240.0 q0,-30 23,-30 q23,0 23,30 z" fill="#E2E8F0" stroke="#334155" stroke-width="1.6"/>
+<text x="75" y="261.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Document Consumer</text>
+<text x="75" y="276.8" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">/ External System</text>
+<rect x="175" y="190" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="178" y="198" width="3.5" height="40" rx="1.75" fill="#2563EB"/>
+<text x="287.0" y="213.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Upload API</text>
+<text x="287.0" y="230.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">FastAPI · PDF / DOCX / DOC / PPTX</text>
+<rect x="175" y="290" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="178" y="298" width="3.5" height="40" rx="1.75" fill="#2563EB"/>
+<text x="287.0" y="313.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Type Detector</text>
+<text x="287.0" y="330.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Format + Native / Scanned</text>
+<polygon points="285.0,380.0 360.0,420 285.0,460.0 210.0,420" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round" filter="url(#sh)"/>
+<text x="285.0" y="416.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Format</text>
+<text x="285.0" y="431.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Router</text>
+<rect x="505" y="190" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="508" y="198" width="3.5" height="40" rx="1.75" fill="#0D9488"/>
+<text x="617.0" y="206.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">LibreOffice Converter</text>
+<text x="617.0" y="223.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">soffice --headless (subprocess)</text>
+<text x="617.0" y="237.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">DOCX · DOC · PPTX → PDF</text>
+<path d="M511,280 H719 Q725,280 725,286 V332 C650.2,320 577.6,344 505,332 V286 Q505,280 511,280 Z" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4" filter="url(#sh)"/>
+<text x="615.0" y="301.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Canonical PDF</text>
+<text x="615.0" y="318.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">one universal input format</text>
+<rect x="505" y="362" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="508" y="370" width="3.5" height="36" rx="1.75" fill="#0D9488"/>
+<text x="617.0" y="383.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">PDF Engine</text>
+<text x="617.0" y="400.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">PyMuPDF / PDFium</text>
+<rect x="505" y="444" width="105" height="52" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="508" y="452" width="3.5" height="36" rx="1.75" fill="#0D9488"/>
+<text x="559.5" y="466.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Native</text>
+<text x="559.5" y="481.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Renderer</text>
+<rect x="620" y="444" width="105" height="52" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="623" y="452" width="3.5" height="36" rx="1.75" fill="#0D9488"/>
+<text x="674.5" y="466.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Scanned</text>
+<text x="674.5" y="481.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Renderer</text>
+<rect x="505" y="526" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="508" y="534" width="3.5" height="32" rx="1.75" fill="#0D9488"/>
+<text x="617.0" y="545.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Image Gen</text>
+<text x="617.0" y="562.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">PNG / JPEG per page</text>
+<rect x="505" y="604" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="508" y="612" width="3.5" height="32" rx="1.75" fill="#0D9488"/>
+<text x="617.0" y="623.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Page Registry</text>
+<text x="617.0" y="640.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Dims / DPI / source format</text>
+<rect x="835" y="185" width="220" height="66" rx="33.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2" filter="url(#sh)"/>
+<rect x="838.5" y="188.5" width="213" height="59" rx="29.5" fill="none" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="969" y="176" width="56" height="18" rx="9" fill="#7C3AED"/>
+<text x="997.0" y="188.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.6">AI MODEL</text>
+<text x="945.0" y="213.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Nemotron Parse</text>
+<text x="945.0" y="230.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Layout Engine</text>
+<rect x="855" y="290" width="170" height="52" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="858" y="298" width="3.5" height="36" rx="1.75" fill="#7C3AED"/>
+<text x="942.0" y="311.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Text Regions</text>
+<text x="942.0" y="328.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">BBox + Content</text>
+<rect x="855" y="360" width="170" height="52" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="858" y="368" width="3.5" height="36" rx="1.75" fill="#7C3AED"/>
+<text x="942.0" y="381.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Table Regions</text>
+<text x="942.0" y="398.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">BBox → Gemma</text>
+<rect x="855" y="430" width="170" height="52" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="858" y="438" width="3.5" height="36" rx="1.75" fill="#7C3AED"/>
+<text x="942.0" y="451.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Figure Regions</text>
+<text x="942.0" y="468.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">BBox → Gemma</text>
+<rect x="835" y="520" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="838" y="528" width="3.5" height="40" rx="1.75" fill="#7C3AED"/>
+<text x="947.0" y="543.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Metadata Normalizer</text>
+<text x="947.0" y="560.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Coords + Order</text>
+<rect x="835" y="604" width="220" height="56" rx="6" fill="#FFFBEB" stroke="#E5C770" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="847" y="622" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#78590F">Nemotron extracts</text>
+<text x="847" y="637" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B4A1F">text blocks, tables, figures,</text>
+<text x="847" y="652" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B4A1F">bboxes and reading order</text>
+<path d="M1171,190 H1379 Q1385,190 1385,196 V244 C1310.2,232 1237.6,256 1165,244 V196 Q1165,190 1171,190 Z" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.4" filter="url(#sh)"/>
+<text x="1275.0" y="212.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Page Metadata</text>
+<text x="1275.0" y="229.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">JSON</text>
+<rect x="1165" y="280" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1168" y="288" width="3.5" height="36" rx="1.75" fill="#0284C7"/>
+<text x="1277.0" y="310.1" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Text / Table / Image Meta</text>
+<rect x="1165" y="354" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1168" y="362" width="3.5" height="36" rx="1.75" fill="#0284C7"/>
+<text x="1277.0" y="375.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Spatial Graph</text>
+<text x="1277.0" y="392.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Hierarchy / Order</text>
+<rect x="1158" y="424" width="234" height="306" rx="10" fill="#ECFEFF" stroke="#0E7490" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+<text x="1170" y="444" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#0E7490" letter-spacing="0.8">GEMMA VISION · IMAGES &amp; TABLES</text>
+<rect x="1165" y="462" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#0E7490" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1168" y="470" width="3.5" height="32" rx="1.75" fill="#0E7490"/>
+<text x="1277.0" y="481.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Region Crop Extractor</text>
+<text x="1277.0" y="498.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Figure / table bbox × page image</text>
+<rect x="1165" y="534" width="220" height="66" rx="33.0" fill="#CFFAFE" stroke="#0E7490" stroke-width="2" filter="url(#sh)"/>
+<rect x="1168.5" y="537.5" width="213" height="59" rx="29.5" fill="none" stroke="#0E7490" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="1299" y="525" width="56" height="18" rx="9" fill="#0E7490"/>
+<text x="1327.0" y="537.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.6">AI MODEL</text>
+<text x="1275.0" y="555.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Gemma 4 Vision (vLLM)</text>
+<text x="1275.0" y="572.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Images: transcribe &amp; interpret</text>
+<text x="1275.0" y="586.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Tables: structure recovery</text>
+<path d="M1171,624 H1264 Q1270,624 1270,630 V678 C1234.3,666 1199.65,690 1165,678 V630 Q1165,624 1171,624 Z" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" filter="url(#sh)"/>
+<text x="1217.5" y="647.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Image</text>
+<text x="1217.5" y="662.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Descriptions</text>
+<path d="M1286,624 H1379 Q1385,624 1385,630 V678 C1349.3,666 1314.65,690 1280,678 V630 Q1280,624 1286,624 Z" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" filter="url(#sh)"/>
+<text x="1332.5" y="647.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Table</text>
+<text x="1332.5" y="662.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Structures</text>
+<rect x="1495" y="190" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1498" y="198" width="3.5" height="36" rx="1.75" fill="#D97706"/>
+<text x="1607.0" y="220.1" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Layout Composer</text>
+<rect x="1495" y="278" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1498" y="286" width="3.5" height="36" rx="1.75" fill="#D97706"/>
+<text x="1607.0" y="300.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">BBox Mapper &amp;</text>
+<text x="1607.0" y="315.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Order Resolver</text>
+<rect x="1495" y="366" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1498" y="374" width="3.5" height="36" rx="1.75" fill="#D97706"/>
+<text x="1607.0" y="396.1" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Placement Engine</text>
+<rect x="1495" y="454" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1498" y="462" width="3.5" height="36" rx="1.75" fill="#D97706"/>
+<text x="1607.0" y="476.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Table Layout</text>
+<text x="1607.0" y="491.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Reconstructor</text>
+<rect x="1495" y="542" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1498" y="550" width="3.5" height="36" rx="1.75" fill="#D97706"/>
+<text x="1607.0" y="564.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Image Placeholder</text>
+<text x="1607.0" y="579.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Injector</text>
+<rect x="1495" y="630" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1498" y="638" width="3.5" height="36" rx="1.75" fill="#D97706"/>
+<text x="1607.0" y="660.1" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Markdown Builder</text>
+<rect x="1825" y="185" width="220" height="66" rx="33.0" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" filter="url(#sh)"/>
+<rect x="1828.5" y="188.5" width="213" height="59" rx="29.5" fill="none" stroke="#DC2626" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="1959" y="176" width="56" height="18" rx="9" fill="#DC2626"/>
+<text x="1987.0" y="188.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.6">AI MODEL</text>
+<text x="1935.0" y="213.7" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Gemma 4 Judge</text>
+<text x="1935.0" y="230.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">vLLM Server</text>
+<rect x="1825" y="290" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1828" y="298" width="3.5" height="40" rx="1.75" fill="#DC2626"/>
+<text x="1937.0" y="314.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Judge &amp; Consistency</text>
+<text x="1937.0" y="329.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Validator</text>
+<polygon points="1935.0,380.0 2010.0,425 1935.0,470.0 1860.0,425" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" filter="url(#sh)"/>
+<text x="1935.0" y="421.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Decision</text>
+<text x="1935.0" y="436.4" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Gate</text>
+<rect x="1825" y="560" width="100" height="56" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1828" y="568" width="3.5" height="40" rx="1.75" fill="#DC2626"/>
+<text x="1877.0" y="592.1" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Optimizer</text>
+<rect x="1945" y="560" width="100" height="56" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1948" y="568" width="3.5" height="40" rx="1.75" fill="#DC2626"/>
+<text x="1997.0" y="584.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Repair</text>
+<text x="1997.0" y="599.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Engine</text>
+<rect x="1825" y="644" width="220" height="72" rx="6" fill="#FFFBEB" stroke="#E5C770" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1837" y="662" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#78590F">Gate policy</text>
+<text x="1837" y="677" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B4A1F">PASS → Output</text>
+<text x="1837" y="692" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B4A1F">FAIL → Repair (bounded)</text>
+<text x="1837" y="707" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5B4A1F">MAX RETRIES → Escalate</text>
+<rect x="2155" y="190" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="2158" y="198" width="3.5" height="40" rx="1.75" fill="#16A34A"/>
+<text x="2267.0" y="214.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Markdown Gen &amp;</text>
+<text x="2267.0" y="229.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Formatter</text>
+<rect x="2155" y="300" width="220" height="56" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-opacity="0.55" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="2158" y="308" width="3.5" height="40" rx="1.75" fill="#16A34A"/>
+<text x="2267.0" y="332.1" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Final Validator</text>
+<path d="M2161,420 H2254 Q2260,420 2260,426 V474 C2224.3,462 2189.65,486 2155,474 V426 Q2155,420 2161,420 Z" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4" filter="url(#sh)"/>
+<text x="2207.5" y="443.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Final</text>
+<text x="2207.5" y="458.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Markdown</text>
+<path d="M2276,420 H2369 Q2375,420 2375,426 V474 C2339.3,462 2304.65,486 2270,474 V426 Q2270,420 2276,420 Z" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4" filter="url(#sh)"/>
+<text x="2322.5" y="443.2" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Structured</text>
+<text x="2322.5" y="458.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">JSON</text>
+<path d="M217.0,877 V941 A68.0,9 0 0 0 353.0,941 V877" fill="#F1F5F9" stroke="#475569" stroke-width="1.3" filter="url(#sh)"/>
+<ellipse cx="285.0" cy="877" rx="68.0" ry="9" fill="#E2E8F0" stroke="#475569" stroke-width="1.3"/>
+<text x="285.0" y="910.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Originals &amp;</text>
+<text x="285.0" y="924.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Canonical PDFs</text>
+<path d="M550.0,877 V941 A65.0,9 0 0 0 680.0,941 V877" fill="#F1F5F9" stroke="#475569" stroke-width="1.3" filter="url(#sh)"/>
+<ellipse cx="615.0" cy="877" rx="65.0" ry="9" fill="#E2E8F0" stroke="#475569" stroke-width="1.3"/>
+<text x="615.0" y="910.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Page</text>
+<text x="615.0" y="924.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Images</text>
+<path d="M1210.0,877 V941 A65.0,9 0 0 0 1340.0,941 V877" fill="#F1F5F9" stroke="#475569" stroke-width="1.3" filter="url(#sh)"/>
+<ellipse cx="1275.0" cy="877" rx="65.0" ry="9" fill="#E2E8F0" stroke="#475569" stroke-width="1.3"/>
+<text x="1275.0" y="910.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Metadata &amp;</text>
+<text x="1275.0" y="924.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Artifacts</text>
+<path d="M2200.0,877 V941 A65.0,9 0 0 0 2330.0,941 V877" fill="#F1F5F9" stroke="#475569" stroke-width="1.3" filter="url(#sh)"/>
+<ellipse cx="2265.0" cy="877" rx="65.0" ry="9" fill="#E2E8F0" stroke="#475569" stroke-width="1.3"/>
+<text x="2265.0" y="910.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Final</text>
+<text x="2265.0" y="924.9" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Outputs</text>
+<text x="40" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748B" letter-spacing="1">LEGEND</text>
+<path d="M130,1018 L166,1018" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<text x="174" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Data flow</text>
+<path d="M253,1018 L289,1018" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#m94A3B8)"/>
+<text x="297" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Persistence</text>
+<path d="M390,1018 L426,1018" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 3" stroke-linejoin="round" marker-end="url(#m475569)"/>
+<text x="434" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Draft path</text>
+<path d="M520,1018 L556,1018" fill="none" stroke="#0E7490" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m0E7490)"/>
+<text x="564" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Gemma vision output</text>
+<path d="M713,1018 L749,1018" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="2 3" stroke-linejoin="round" marker-end="url(#mB45309)"/>
+<text x="757" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Critique</text>
+<path d="M829,1018 L865,1018" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#mC0392B)"/>
+<text x="873" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Repair loop</text>
+<path d="M966,1018 L1002,1018" fill="none" stroke="#2E7D32" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#m2E7D32)"/>
+<text x="1010" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Pass</text>
+<path d="M1054,1018 L1090,1018" fill="none" stroke="#7E3FA8" stroke-width="2" stroke-dasharray="1.5 4" stroke-linejoin="round" marker-end="url(#m7E3FA8)"/>
+<text x="1098" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Escalation</text>
+<rect x="1214" y="1008" width="34" height="20" rx="4" fill="#fff" stroke="#475569"/><rect x="1214" y="1008" width="3" height="20" fill="#475569"/>
+<text x="1256" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Component</text>
+<rect x="1339" y="1008" width="34" height="20" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+<text x="1381" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">AI model</text>
+<polygon points="1471,1007 1488,1018 1471,1029 1454,1018" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+<text x="1496" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Decision</text>
+<path d="M1564,1008 H1598 V1024 C1586,1018 1575,1032 1564,1024 Z" fill="#F1F5F9" stroke="#475569" stroke-width="1.3"/>
+<text x="1606" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Data artifact</text>
+<path d="M1699,1012 V1025 A17,4 0 0 0 1733,1025 V1012" fill="#F1F5F9" stroke="#475569" stroke-width="1.3"/><ellipse cx="1716" cy="1012" rx="17" ry="4" fill="#E2E8F0" stroke="#475569" stroke-width="1.3"/>
+<text x="1741" y="1022" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Data store</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmZjgzZTIxYy1hODM1LTQwMzYtYThhOC0yZWRkNmRjMjY3NzEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGAY9/+o11WCklGaLu+LwHgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZWVlMDc0ZC03MGRlLTQ5ZWEtYTdhZS0zZDE2Mjk0N2M2M2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNonLYDpv7mOPnTpjAZMzTEewAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg9+93ARUJwEDVynY1uJ59JeiwEVMdudrFiAET+K1uXRqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMqnIzQ1hK6kPdORLlKX7FYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKPo23quzj9D3Y7PMNdUybTl9Zymvq+r5os3yZcsgkTwZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GdKjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZmODNlMjFjLWE4MzUtNDAzNi1hOGE4LTJlZGQ2ZGMyNjc3MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY3MDgwNDk2LTk1MzEtNDIyZC1iZTRjLTQ1NjBjYmIxMGI0ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD373cBFQnAQNXKdjW4nn0l6LARUx252sWIARP4rW5dGqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSubCxsHTYULBij8JT8cyxgnWzEftgP5l+T8PbhRf+wKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggogNEuEHEPJGj5mM8Z4UenAfYAU3KJXpSvwF6BWIGE690Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPwZi3gX+h5YnDu5gV8Ld/QlJC3IED4nPvaYfd0QIiLIRdcOxvsgmzJQ30vjj7hEUVYCYGHInbubuOhm4ylJ4YQ=</c2pa:manifest></metadata></svg>
